@@ -1,0 +1,9 @@
+# Backend specific ignores
+venv/
+.env
+__pycache__/
+*.pyc
+uploads/
+
+# Optional: ignore the pre-compiled models if you want them generated locally only
+# ml/saved_models/*.pkl

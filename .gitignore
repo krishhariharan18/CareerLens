@@ -1,0 +1,14 @@
+# Root level ignores
+.DS_Store
+Thumbs.db
+node_modules/
+
+# IDE ignores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+*.env
